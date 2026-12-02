@@ -108,24 +108,24 @@ dl.skills div{grid-template-columns:1fr;gap:2px}
 <div class="avatar"><span>AJ</span><img src="assets/photo.jpg" alt="Photo of Aryan Jaiswal" onerror="this.remove()"></div>
 <h1>Aryan Jaiswal</h1>
 <p class="role">Python full-stack developer building AI and data products</p>
-<p class="lede">MCA graduate from Varanasi, now based in Noida and training as a Python full-stack developer at QSpiders. I build and deploy web apps with Django, React and machine learning, from the model to the live link.</p>
+<p class="lede">MCA graduate from Varanasi, now based in Noida and training as a Python full-stack developer at QSpiders. I build and deploy AI-powered web apps with FastAPI, Django and React, from the model to the live link.</p>
 <div class="btns">
 <a class="btn primary" href="#projects">See my projects</a>
 <a class="btn" href="assets/Aryan_Jaiswal_Resume_Developer.pdf" download>Resume (Developer)</a>
-<a class="btn" href="assets/Aryan_Jaiswal_Resume_Data_Analytics.pdf" download>Resume (Data)</a>
+<a class="btn" href="assets/Aryan_Jaiswal_Resume_Data_Analytics.pdf" download>Resume (Data Analytics)</a>
 </div>
 </div>
 <div class="feature" aria-label="Featured project">
 <div class="fl">Featured project</div>
-<h3>Dynamic AI Chatbot</h3>
-<p>A voice-enabled assistant I built and deployed end to end. Every reply passes through these four layers.</p>
+<h3>Sahayak, a voice companion for first-time smartphone users</h3>
+<p>Speak in your own language and it listens, sees your screen or camera, and guides you one step at a time. Live on Render.</p>
 <ul class="flow">
-<li><b>Browser</b>React interface with voice input and output</li>
-<li><b>API</b>Django REST with JWT login and email OTP sign-up</li>
-<li><b>Model</b>Google Gemini through a provider-neutral LLM layer</li>
-<li><b>Data</b>PostgreSQL on Neon, running in Docker on Render</li>
+<li><b>Browser</b>React app with live voice, screen, camera and file sharing</li>
+<li><b>Server</b>FastAPI WebSocket proxy that keeps the API key private</li>
+<li><b>Model</b>Gemini Live API for speech, vision and tool calls</li>
+<li><b>Extras</b>Web search with sources, live captions, session-only memory</li>
 </ul>
-<div class="btns"><a class="btn primary" href="https://chatbot-web-yhtv.onrender.com/" target="_blank" rel="noopener">Try the live demo</a><a class="btn" href="https://github.com/AryanJaiswal9454/Dynamic-Chatbot" target="_blank" rel="noopener">View code</a></div>
+<div class="btns"><a class="btn primary" href="https://voice-agent-frontend-rbcp.onrender.com/" target="_blank" rel="noopener">Try the live demo</a><a class="btn" href="https://github.com/AryanJaiswal9454/Voice-Agent" target="_blank" rel="noopener">View code</a></div>
 </div>
 </div></section>
 
@@ -134,8 +134,8 @@ dl.skills div{grid-template-columns:1fr;gap:2px}
 <p class="sub">Deployed, with source code on GitHub. Filter by the kind of role you are hiring for.</p>
 <div class="chips" role="group" aria-label="Filter projects">
 <button class="chip" type="button" data-f="all" aria-pressed="true">All</button>
-<button class="chip" type="button" data-f="ai" aria-pressed="false">AI</button>
-<button class="chip" type="button" data-f="data" aria-pressed="false">Data</button>
+<button class="chip" type="button" data-f="ai" aria-pressed="false">Artificial Intelligence</button>
+<button class="chip" type="button" data-f="data" aria-pressed="false">Data Analytics</button>
 </div>
 <div id="list"></div>
 <p class="note">Live demos run on free hosting and can take up to a minute to wake up on the first visit.</p>
@@ -161,10 +161,10 @@ dl.skills div{grid-template-columns:1fr;gap:2px}
 <h2>Skills</h2>
 <dl class="skills">
 <div><dt>Languages</dt><dd>Python, SQL, C, JavaScript</dd></div>
-<div><dt>AI and ML</dt><dd>Generative AI, LLM APIs (Google Gemini), prompt engineering, scikit-learn, LightGBM, Pandas, NumPy</dd></div>
-<div><dt>Web</dt><dd>Django, Django REST Framework, FastAPI, React.js, Streamlit, HTML5, CSS3</dd></div>
+<div><dt>AI and ML</dt><dd>Generative AI, real-time voice AI (Gemini Live), LLM APIs, prompt engineering, scikit-learn, LightGBM, Pandas, NumPy</dd></div>
+<div><dt>Web</dt><dd>FastAPI, Django, Django REST Framework, React.js, WebSockets, Streamlit, HTML5, CSS3</dd></div>
 <div><dt>Databases</dt><dd>MySQL, PostgreSQL, Oracle SQL*Plus</dd></div>
-<div><dt>Tools</dt><dd>Git, GitHub, Docker, Render, Tableau, VS Code</dd></div>
+<div><dt>Tools</dt><dd>Git, GitHub, Docker, Render, Playwright, Tableau, VS Code</dd></div>
 </dl>
 </div>
 <div>
@@ -198,6 +198,7 @@ dl.skills div{grid-template-columns:1fr;gap:2px}
 
 <script>
 var P=[
+{k:['ai'],t:'Sahayak',s:'Real-time multilingual voice AI assistant',b:['Voice-first helper for people new to smartphones: live two-way speech in Hindi, English and more, with interruption handling.','Sees a shared screen, camera or photo and coaches the next step as the screen changes; searches the web and shows sources.','FastAPI WebSocket server and installable React app, with a noise-gated audio pipeline, session-only memory and automatic model fallbacks.','70+ automated tests (unittest, Node, Playwright end-to-end); Docker, deployed on Render.'],g:['FastAPI','React','WebSockets','Gemini Live API','Docker'],l:[['Live demo','https://voice-agent-frontend-rbcp.onrender.com/'],['GitHub','https://github.com/AryanJaiswal9454/Voice-Agent']]},
 {k:['ai'],t:'Dynamic AI Chatbot',s:'Full-stack, voice-enabled assistant',b:['React and Django REST chatbot that answers with Google Gemini through a provider-neutral LLM layer.','Prompt composition, context management, sentiment-aware tone, and retry with fallback.','JWT login, email OTP sign-up, voice input and output, admin analytics, 21 automated tests.','Runs in Docker on Render with PostgreSQL on Neon.'],g:['React','Django REST','Google Gemini','PostgreSQL','Docker'],l:[['Live demo','https://chatbot-web-yhtv.onrender.com/'],['GitHub','https://github.com/AryanJaiswal9454/Dynamic-Chatbot']]},
 {k:['ai','data'],t:'UPI Fraud Detection',s:'Machine learning',st:'In progress',b:['Flags potentially fraudulent UPI transactions.','Trained and compared Random Forest and Gradient Boosting models, deployed as an interactive Streamlit app.','Now improving the dataset the model is trained on to make its predictions stronger.'],g:['Python','scikit-learn','Pandas','Streamlit'],l:[['Live demo','https://upi-fraud-detection-projectaj.streamlit.app/'],['GitHub','https://github.com/AryanJaiswal9454/upi-fraud-detection']]},
 {k:['ai'],t:'CareerBridge AI',s:'Resume and job description matching',b:['Django platform that uses Generative AI to analyse resumes, match them to job descriptions and find skill gaps.','Builds career roadmaps; REST APIs, file uploads and MySQL, deployed on Render.'],g:['Django','DRF','Generative AI','MySQL'],l:[['Live demo','https://careerbridge-frontend-4ne9.onrender.com/'],['GitHub','https://github.com/AryanJaiswal9454/CareerBridge']]},
